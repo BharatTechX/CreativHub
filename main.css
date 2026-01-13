@@ -1,0 +1,689 @@
+*::selection {
+    color: black;
+    background-color: red;
+}
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.navbar-toggler-icon {
+    background-color: white;
+    /* अपना पसंदीदा रंग दें */
+}
+
+
+/* color picker */
+
+#customBtn {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%) translateX(50px);
+    /* thoda right se start */
+    opacity: 0;
+    /* initially invisible */
+    transition: 1.5s ease;
+    /* smooth transition */
+    z-index: 3;
+    
+}
+
+#customBtn.show {
+    opacity: 1;
+    transform: translateY(-50%) translateX(10px);
+    /* final position */
+}
+
+.borde {
+    /* border: 2px solid black; */
+    padding: 10px;
+    /* dots border se door */
+    box-sizing: border-box;
+    box-shadow: 0px 0px 3px 1px red;
+    border-radius: 10px;
+    display: flex;
+
+
+}
+
+.color-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* dots ke beech gap */
+}
+
+
+.borde1 {
+    /* border: 2px solid black; */
+    padding: 5px;
+    /* dots border se door */
+    box-sizing: border-box;
+    border: 2px solid blanchedalmond;
+    border-radius: 10px;
+    display: flex;
+    padding-left: 0px;
+
+
+
+}
+
+.font-box1 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    /* dots ke beech gap */
+}
+
+/* dots */
+.color-btn {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+/* side font  */
+.font-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 400px;
+    margin-bottom: 20px;
+}
+
+.font-btn {
+    height: 60px;
+    border: 1.5px solid #cfd6e0;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.font-btn:hover {
+    border-color: #000;
+}
+
+/* Font previews */
+.courier {
+    font-family: 'Courier New', monospace;
+}
+
+.sans {
+    font-family: sans-serif;
+}
+
+.lucida {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+        'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.inter {
+    font-family: 'Inter', sans-serif;
+}
+
+.merriweather {
+    font-family: 'Merriweather', serif;
+}
+
+.nunito {
+    font-family: 'Nunito', sans-serif;
+}
+
+.montserrat {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.roboto {
+    font-family: 'Roboto', sans-serif;
+}
+
+
+
+.row {
+    margin-bottom: 12px;
+    /* rows ke beech gap */
+}
+
+
+.font-box {
+    font-size: 16px;
+}
+
+.font-box:hover {
+    background: #f5f5f5;
+}
+
+
+
+
+
+.navbar-nav .nav-link {
+    text-decoration: none;
+    color: black;
+    position: relative;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: red;
+    left: 0;
+    bottom: 0;
+    transition: width 0.3s ease;
+    border-radius: 50%;
+
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%
+}
+
+
+img.animation {
+    width: 35px;
+    animation-name: sideBounce;
+    animation-timing-function: ease-out;
+    animation-delay: 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    animation-direction: normal;
+    animation-duration: 2s;
+}
+
+
+@keyframes sideBounce {
+    0% {
+        transform: translateX(-500%);
+    }
+
+    60% {
+        transform: translateX(0%) rotateY(360deg) scale(1);
+    }
+
+    80% {
+        transform: translateX(0%) rotateY(360deg) scale(1.5);
+    }
+
+    85% {
+        transform: translateX(0%) rotateY(360deg) scale(1);
+    }
+
+    90% {
+        transform: translateX(0%) rotateY(360deg) scale(1.5);
+    }
+
+    95% {
+        transform: translateX(0%) rotateY(360deg) scale(1);
+    }
+
+    100% {
+        transform: translatex(0%) rotatex(360deg) scale(1.4);
+    }
+}
+
+
+#dropdownmenu {
+    background-color: black;
+
+}
+
+#onesection a {
+    color: white;
+
+
+
+}
+
+#dropdownmenu .dropdown-item:hover {
+    background-color: white;
+    color: red !important;
+
+
+}
+
+#onesection {
+
+
+    background-image: url(./gallery/5073414.jpg);
+
+    /* background-image: url(https://media.istockphoto.com/id/477473902/photo/tea-plantations.jpg?s=612x612&w=0&k=20&c=6V4oFEe4iqofERaro5Ivw4O-8tZVtxIUOOpZiIhUBlk=) ;
+    */
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-position: center; */
+    color: white;
+}
+
+
+
+
+#carouselExampleSlidesOnly {
+    border: 10px solid gray;
+    border-radius: 30px;
+    width: 60%;
+    /* aspect-ratio: 1/1; */
+    /* height: 600px; */
+    margin: auto;
+    overflow: hidden;
+    margin-top: 20px;
+    margin-top: 20px;
+}
+
+.carousel-inner img {
+
+    width: 100%;
+
+
+
+
+}
+
+
+/* ---------brandname-------- */
+.container {
+    margin-top: 30px !important;
+    padding-bottom: 20px;
+}
+
+#one {
+
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+#two {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+#three {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+#four {
+    font-family: monospace;
+
+}
+
+#five {
+    font-family: sans-serif;
+
+}
+
+#six {
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+
+/* second----part icon */
+.icon img {
+    width: 20px;
+    height: 20px;
+    background-color: gray;
+    box-shadow: 0px 0px 5px 20px gray;
+    border-radius: 20px;
+
+
+
+}
+
+.backgroundcolor {
+    background-color:
+        rgba(211, 211, 211, 0.500);
+}
+
+.big-text {
+    font-size: 30px;
+    font-weight: bold;
+    font-variant: small-caps;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.listnone ul {
+    list-style: none;
+    list-style: "✔️";
+
+}
+
+.group {
+    border-radius: 30px;
+}
+
+.group:hover {
+    background-image: url(./gallery/icon/wattpad\ \(1\).png);
+    background-position-y: top;
+
+    background-position-y: center;
+
+    background-color: rgba(245, 245, 245, 0.525);
+
+
+
+}
+
+
+
+
+
+
+/* <!-- card section --> */
+
+.backgroundcolorr {
+    background-color: black;
+}
+
+.groupss {
+    border: transparent;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+}
+
+.groupss img {
+    border-radius: 20px;
+}
+
+.card-text {
+    display: flex;
+    gap: 30px;
+
+}
+
+span.button {
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 5px;
+    font-size: 12px;
+    font-variant: small-caps;
+
+
+}
+
+
+
+span.buttonborder {
+
+
+
+
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 5px;
+    font-size: 12px;
+    font-variant: small-caps;
+}
+
+.flex {
+    flex-wrap: wrap;
+}
+
+.onhovercolorchange:hover {
+    background-color: red;
+}
+
+.onhoverchange {
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 50px;
+}
+
+.onhoverchange:hover {
+    background-color: red;
+    color: white;
+}
+
+
+/* rating---- part-- */
+
+.card-img-bottom {
+    width: 100px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+
+
+}
+
+span.big-font {
+    font-size: 20px;
+    font-family: sans-serif;
+    font-variant: small-caps;
+}
+
+/* card----3css  the studio jurnal*/
+.backgroundd {
+    box-shadow: 0px 0px 0px 10px lightgray;
+
+    background-color: lightgray;
+    width: fit-content;
+    border-radius: 40px;
+
+
+}
+
+.button,
+.buttonborder {
+    font-size: 20px !important;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+/* optional: icon size */
+.button i,
+.buttonborder i {
+    font-size: 20px;
+}
+
+
+
+.activhover a:hover {
+    color: red;
+
+
+
+}
+
+/* Optional: Add basic styles for the link */
+.activhover a {
+    color: black;
+    text-decoration: none;
+}
+
+.rounded-img {
+    border-radius: 50%;
+    width: 10%;
+    aspect-ratio: 1/1;
+
+}
+
+.card {
+    overflow: hidden;
+    /* smooth rounded corners */
+}
+
+.card-img-top {
+    transition: transform 0.5s ease;
+    border-radius: 20px;
+    /* image को भी same rounding देना जरूरी */
+    z-index: 1;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+
+.card-body {
+    /* position: relative; */
+    z-index: 2;
+    /* content ऊपर रहे */
+}
+
+
+
+/* animation icon social */
+img.icon1 {
+    gap: 10px;
+    animation-name: icon;
+    animation-timing-function: ease-in-out;
+    animation-delay: 2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    animation-duration: 2s;
+    animation-direction: alternate;
+}
+
+@keyframes icon {
+    0% {
+        transform: translateX(-400px);
+
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+img.icon2 {
+    gap: 10px;
+    animation-name: icon;
+    animation-timing-function: ease-in-out;
+    animation-delay: 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    animation-duration: 1s;
+    animation-direction: alternate;
+}
+
+@keyframes icon {
+    0% {
+        transform: translateX(-400px);
+
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+img.icon3 {
+    gap: 10px;
+    animation-name: icon;
+    animation-timing-function: ease-in-out;
+    animation-delay: 2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    animation-duration: 2s;
+    animation-direction: alternate;
+}
+
+@keyframes icon {
+    0% {
+        transform: translateX(-400px);
+
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+img.icon4 {
+    gap: 10px;
+    animation-name: icon;
+    animation-timing-function: ease-in-out;
+    animation-delay: 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    animation-duration: 1s;
+    animation-direction: alternate;
+}
+
+@keyframes icon {
+    0% {
+        transform: translateX(-400px);
+
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+
+
+
+
+img.iconsocial {
+    width: 20px;
+    border-radius: 50%;
+
+}
+
+
+.listnone {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+/* animation-----content */
+.animationcontent {
+
+    animation-name: content;
+    animation-timing-function: ease-in-out;
+    animation-duration: 3s;
+    animation-delay: 1.5;
+    animation-iteration-count: initial;
+    animation-fill-mode: both;
+    animation-direction: alternate;
+
+}
+
+@keyframes content {
+
+    0% {
+        /* transform:translatex(-300%)  ; */
+        opacity: 0;
+    }
+
+    100% {
+        transition: 2s;
+        transform: translateX(0);
+    }
+}
+
+
+.listnone .nav-link {
+    text-decoration: none;
+    color: black;
+    position: relative;
+}
+
+.listnone .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: red;
+    left: 0;
+    bottom: 0;
+    transition: width 0.3s ease;
+
+}
+
+.listnone .nav-link:hover::after {
+    width: 30%
+}
